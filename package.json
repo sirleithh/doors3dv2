@@ -1,0 +1,8 @@
+{
+  "name": "doors3d",
+  "version": "3.0.0",
+  "description": "DOORS 3D - 1-4 kişilik ortak otel kâbusu",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
